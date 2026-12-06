@@ -4,6 +4,8 @@ An independent Aiu Lab demonstration of data ingestion, quality controls, a SQL 
 
 **Problem:** a useful dashboard depends on validated records and traceable metric definitions. This project makes both the result and its lineage inspectable.
 
+[Open the interactive analytics workspace](https://aiu-lab-engineering-demos.ayu-aiulab.chatgpt.site/analytics) to explore filters, reports and the data quality reconciliation.
+
 ## Run and verify
 
 Requires Python 3.12, with standard library only.
