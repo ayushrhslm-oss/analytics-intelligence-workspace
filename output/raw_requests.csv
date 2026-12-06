@@ -1,0 +1,366 @@
+request_id,opened,closed,service,region,status,cost_units
+REQ0001,2026-01-21,2026-01-23,Analytics,North,Resolved,38
+REQ0002,2026-01-05,2026-01-10,Service support,North,Resolved,21
+REQ0003,2026-01-19,2026-01-21,Cloud workspace,North,Resolved,39
+REQ0004,2026-01-17,2026-01-22,Service support,North,Resolved,63
+REQ0005,2026-01-08,2026-01-15,Cloud workspace,South,Resolved,10
+REQ0006,2026-01-06,2026-01-08,Service support,Central,Resolved,37
+REQ0007,2026-01-11,2026-01-14,Analytics,North,Resolved,54
+REQ0008,2026-01-20,2026-01-25,Cloud workspace,North,Resolved,25
+REQ0009,2026-01-13,2026-01-18,Analytics,South,Resolved,56
+REQ0010,2026-01-19,2026-01-21,Analytics,South,Resolved,47
+REQ0011,2026-01-03,2026-01-07,Analytics,North,Resolved,56
+REQ0012,2026-01-06,2026-01-09,Cloud workspace,Central,Resolved,19
+REQ0013,2026-01-20,2026-01-22,Service support,North,Resolved,30
+REQ0014,2026-01-15,,Cloud workspace,Central,Open,81
+REQ0015,2026-01-08,,Service support,Central,Open,39
+REQ0016,2026-01-02,2026-01-04,Cloud workspace,Central,Resolved,82
+REQ0017,2026-01-23,2026-01-27,Cloud workspace,North,Resolved,68
+REQ0018,2026-01-05,2026-01-10,Cloud workspace,North,Resolved,78
+REQ0019,2026-01-09,2026-01-14,Service support,South,Resolved,61
+REQ0020,2026-01-12,2026-01-13,Analytics,North,Resolved,16
+REQ0021,2026-01-04,2026-01-08,Analytics,South,Resolved,86
+REQ0022,2026-01-03,2026-01-07,Cloud workspace,Central,Resolved,77
+REQ0023,2026-01-09,2026-01-10,Service support,North,Resolved,78
+REQ0024,2026-01-09,2026-01-13,Service support,Central,Resolved,30
+REQ0025,2026-01-15,,Analytics,South,Open,74
+REQ0026,2026-01-06,,Service support,North,Open,74
+REQ0027,2026-01-20,2026-01-22,Analytics,North,Resolved,79
+REQ0028,2026-01-17,2026-01-18,Analytics,South,Resolved,24
+REQ0029,2026-01-12,2026-01-17,Cloud workspace,North,Resolved,20
+REQ0030,2026-01-03,2026-01-08,Service support,Central,Resolved,26
+REQ0031,2026-01-05,,Service support,Central,Open,43
+REQ0032,2026-01-17,,Service support,Central,Open,35
+REQ0033,2026-01-23,,Cloud workspace,Central,Open,57
+REQ0034,2026-01-15,2026-01-17,Service support,Central,Resolved,18
+REQ0035,2026-01-11,2026-01-16,Analytics,South,Resolved,38
+REQ0036,2026-01-01,2026-01-03,Analytics,South,Resolved,18
+REQ0037,2026-01-02,2026-01-05,Cloud workspace,North,Resolved,72
+REQ0038,2026-01-07,2026-01-12,Service support,North,Resolved,83
+REQ0039,2026-01-16,2026-01-18,Analytics,Central,Resolved,22
+REQ0040,2026-01-04,2026-01-08,Service support,Central,Resolved,69
+REQ0041,2026-01-24,2026-01-25,Analytics,South,Resolved,17
+REQ0042,2026-01-13,2026-01-14,Service support,Central,Resolved,41
+REQ0043,2026-01-07,2026-01-11,Analytics,South,Resolved,33
+REQ0044,2026-01-09,,Cloud workspace,North,Open,66
+REQ0045,2026-01-18,2026-01-23,Analytics,North,Resolved,11
+REQ0046,2026-01-03,2026-01-07,Analytics,North,Resolved,37
+REQ0047,2026-01-13,2026-01-17,Analytics,North,Resolved,43
+REQ0048,2026-01-15,2026-01-21,Cloud workspace,Central,Resolved,81
+REQ0049,2026-01-22,2026-01-25,Service support,Central,Resolved,37
+REQ0050,2026-01-02,2026-01-05,Service support,South,Resolved,17
+REQ0051,2026-01-02,2026-01-07,Service support,Central,Resolved,30
+REQ0052,2026-01-02,,Service support,North,Open,86
+REQ0053,2026-01-03,2026-01-08,Service support,North,Resolved,41
+REQ0054,2026-01-19,2026-01-23,Service support,North,Resolved,84
+REQ0055,2026-01-19,,Service support,Central,Open,50
+REQ0056,2026-01-08,2026-01-14,Cloud workspace,Central,Resolved,48
+REQ0057,2026-01-15,2026-01-20,Cloud workspace,North,Resolved,82
+REQ0058,2026-01-04,2026-01-07,Analytics,South,Resolved,26
+REQ0059,2026-01-12,2026-01-14,Analytics,North,Resolved,66
+REQ0060,2026-01-18,2026-01-23,Service support,Central,Resolved,11
+REQ0061,2026-02-22,,Service support,Central,Open,27
+REQ0062,2026-02-09,2026-02-11,Analytics,North,Resolved,44
+REQ0063,2026-02-10,2026-02-12,Service support,North,Resolved,43
+REQ0064,2026-02-17,,Cloud workspace,Central,Open,16
+REQ0065,2026-02-03,2026-02-04,Service support,Central,Resolved,10
+REQ0066,2026-02-11,,Analytics,South,Open,66
+REQ0067,2026-02-18,2026-02-19,Service support,Central,Resolved,19
+REQ0068,2026-02-23,2026-02-26,Analytics,South,Resolved,84
+REQ0069,2026-02-18,2026-02-21,Analytics,Central,Resolved,56
+REQ0070,2026-02-02,2026-02-08,Cloud workspace,North,Resolved,23
+REQ0071,2026-02-12,,Service support,Central,Open,40
+REQ0072,2026-02-06,2026-02-09,Analytics,Central,Resolved,62
+REQ0073,2026-02-22,2026-02-23,Service support,North,Resolved,58
+REQ0074,2026-02-02,2026-02-06,Cloud workspace,North,Resolved,54
+REQ0075,2026-02-10,2026-02-12,Analytics,North,Resolved,61
+REQ0076,2026-02-11,,Cloud workspace,North,Open,54
+REQ0077,2026-02-21,2026-02-26,Service support,Central,Resolved,52
+REQ0078,2026-02-01,2026-02-04,Analytics,Central,Resolved,14
+REQ0079,2026-02-04,2026-02-07,Service support,Central,Resolved,65
+REQ0080,2026-02-20,2026-02-25,Service support,North,Resolved,34
+REQ0081,2026-02-09,2026-02-14,Analytics,South,Resolved,78
+REQ0082,2026-02-22,2026-02-24,Service support,South,Resolved,56
+REQ0083,2026-02-14,,Analytics,South,Open,50
+REQ0084,2026-02-22,,Analytics,South,Open,49
+REQ0085,2026-02-22,2026-02-25,Cloud workspace,Central,Resolved,80
+REQ0086,2026-02-05,2026-02-09,Analytics,Central,Resolved,32
+REQ0087,2026-02-20,2026-02-21,Service support,Central,Resolved,48
+REQ0088,2026-02-10,2026-02-15,Analytics,Central,Resolved,51
+REQ0089,2026-02-15,2026-02-20,Cloud workspace,Central,Resolved,70
+REQ0090,2026-02-24,2026-03-01,Analytics,South,Resolved,89
+REQ0091,2026-02-11,2026-02-13,Analytics,North,Resolved,35
+REQ0092,2026-02-05,2026-02-09,Analytics,North,Resolved,88
+REQ0093,2026-02-03,,Cloud workspace,Central,Open,34
+REQ0094,2026-02-23,2026-02-25,Service support,Central,Resolved,28
+REQ0095,2026-02-21,,Service support,North,Open,64
+REQ0096,2026-02-08,2026-02-09,Analytics,South,Resolved,81
+REQ0097,2026-02-08,2026-02-12,Analytics,Central,Resolved,77
+REQ0098,2026-02-18,,Service support,Central,Open,88
+REQ0099,2026-02-24,2026-03-01,Service support,Central,Resolved,67
+REQ0100,2026-02-06,2026-02-08,Service support,Central,Resolved,45
+REQ0101,2026-02-17,2026-02-21,Cloud workspace,South,Resolved,19
+REQ0102,2026-02-23,2026-02-26,Cloud workspace,North,Resolved,79
+REQ0103,2026-02-03,2026-02-05,Analytics,North,Resolved,37
+REQ0104,2026-02-03,2026-02-07,Cloud workspace,Central,Resolved,63
+REQ0105,2026-02-02,2026-02-07,Analytics,Central,Resolved,12
+REQ0106,2026-02-19,2026-02-22,Cloud workspace,Central,Resolved,48
+REQ0107,2026-02-13,2026-02-18,Cloud workspace,South,Resolved,87
+REQ0108,2026-02-08,2026-02-12,Cloud workspace,North,Resolved,13
+REQ0109,2026-02-13,2026-02-17,Cloud workspace,South,Resolved,31
+REQ0110,2026-02-15,2026-02-19,Analytics,South,Resolved,85
+REQ0111,2026-02-19,2026-02-23,Service support,North,Resolved,27
+REQ0112,2026-02-15,2026-02-18,Analytics,North,Resolved,37
+REQ0113,2026-02-15,2026-02-19,Cloud workspace,Central,Resolved,45
+REQ0114,2026-02-14,2026-02-20,Cloud workspace,North,Resolved,79
+REQ0115,2026-02-02,2026-02-09,Cloud workspace,North,Resolved,15
+REQ0116,2026-02-01,2026-02-06,Analytics,North,Resolved,29
+REQ0117,2026-02-08,2026-02-13,Analytics,Central,Resolved,37
+REQ0118,2026-02-15,2026-02-17,Service support,Central,Resolved,87
+REQ0119,2026-02-20,2026-02-22,Service support,South,Resolved,49
+REQ0120,2026-02-04,,Service support,North,Open,58
+REQ0121,2026-03-13,2026-03-15,Service support,North,Resolved,23
+REQ0122,2026-03-23,2026-03-24,Cloud workspace,South,Resolved,82
+REQ0123,2026-03-02,2026-03-05,Cloud workspace,South,Resolved,18
+REQ0124,2026-03-17,2026-03-21,Service support,Central,Resolved,72
+REQ0125,2026-03-04,2026-03-11,Cloud workspace,Central,Resolved,68
+REQ0126,2026-03-23,2026-03-28,Analytics,Central,Resolved,44
+REQ0127,2026-03-20,2026-03-25,Service support,Central,Resolved,44
+REQ0128,2026-03-11,2026-03-15,Analytics,North,Resolved,41
+REQ0129,2026-03-15,2026-03-18,Service support,South,Resolved,13
+REQ0130,2026-03-16,2026-03-19,Cloud workspace,North,Resolved,43
+REQ0131,2026-03-11,2026-03-14,Cloud workspace,South,Resolved,81
+REQ0132,2026-03-01,2026-03-05,Service support,North,Resolved,72
+REQ0133,2026-03-18,2026-03-22,Analytics,South,Resolved,67
+REQ0134,2026-03-01,2026-03-03,Analytics,Central,Resolved,49
+REQ0135,2026-03-22,2026-03-27,Service support,Central,Resolved,54
+REQ0136,2026-03-14,2026-03-18,Service support,South,Resolved,44
+REQ0137,2026-03-10,2026-03-12,Cloud workspace,North,Resolved,50
+REQ0138,2026-03-04,,Service support,South,Open,34
+REQ0139,2026-03-07,2026-03-12,Service support,Central,Resolved,77
+REQ0140,2026-03-20,2026-03-23,Cloud workspace,North,Resolved,39
+REQ0141,2026-03-12,2026-03-17,Analytics,Central,Resolved,26
+REQ0142,2026-03-09,2026-03-11,Analytics,North,Resolved,72
+REQ0143,2026-03-04,2026-03-08,Analytics,South,Resolved,66
+REQ0144,2026-03-11,2026-03-15,Analytics,North,Resolved,24
+REQ0145,2026-03-03,2026-03-09,Cloud workspace,Central,Resolved,16
+REQ0146,2026-03-05,,Analytics,South,Open,41
+REQ0147,2026-03-04,2026-03-09,Service support,Central,Resolved,38
+REQ0148,2026-03-17,,Cloud workspace,Central,Open,85
+REQ0149,2026-03-14,2026-03-19,Cloud workspace,South,Resolved,22
+REQ0150,2026-03-07,2026-03-08,Service support,North,Resolved,30
+REQ0151,2026-03-08,2026-03-09,Analytics,South,Resolved,62
+REQ0152,2026-03-15,2026-03-16,Service support,South,Resolved,39
+REQ0153,2026-03-10,2026-03-14,Service support,Central,Resolved,19
+REQ0154,2026-03-22,2026-03-27,Analytics,Central,Resolved,35
+REQ0155,2026-03-14,2026-03-16,Analytics,South,Resolved,44
+REQ0156,2026-03-05,2026-03-08,Analytics,North,Resolved,86
+REQ0157,2026-03-24,2026-03-28,Service support,Central,Resolved,48
+REQ0158,2026-03-23,2026-03-27,Cloud workspace,Central,Resolved,66
+REQ0159,2026-03-03,,Service support,North,Open,87
+REQ0160,2026-03-09,2026-03-14,Analytics,North,Resolved,85
+REQ0161,2026-03-01,2026-03-03,Service support,Central,Resolved,70
+REQ0162,2026-03-17,,Service support,Central,Open,84
+REQ0163,2026-03-14,,Service support,Central,Open,54
+REQ0164,2026-03-14,2026-03-21,Cloud workspace,Central,Resolved,30
+REQ0165,2026-03-11,2026-03-17,Cloud workspace,South,Resolved,61
+REQ0166,2026-03-18,2026-03-21,Analytics,Central,Resolved,51
+REQ0167,2026-03-04,2026-03-05,Cloud workspace,South,Resolved,79
+REQ0168,2026-03-15,2026-03-18,Cloud workspace,North,Resolved,89
+REQ0169,2026-03-16,2026-03-18,Service support,Central,Resolved,44
+REQ0170,2026-03-18,2026-03-22,Analytics,Central,Resolved,25
+REQ0171,2026-03-01,2026-03-03,Service support,South,Resolved,49
+REQ0172,2026-03-18,2026-03-20,Analytics,South,Resolved,24
+REQ0173,2026-03-15,2026-03-19,Analytics,South,Resolved,47
+REQ0174,2026-03-17,2026-03-21,Service support,Central,Resolved,70
+REQ0175,2026-03-08,2026-03-10,Cloud workspace,South,Resolved,86
+REQ0176,2026-03-17,,Service support,North,Open,63
+REQ0177,2026-03-11,2026-03-14,Service support,Central,Resolved,48
+REQ0178,2026-03-19,2026-03-21,Service support,South,Resolved,67
+REQ0179,2026-03-18,2026-03-25,Cloud workspace,Central,Resolved,79
+REQ0180,2026-03-13,,Cloud workspace,Central,Open,40
+REQ0181,2026-04-19,,Cloud workspace,North,Open,15
+REQ0182,2026-04-11,2026-04-15,Service support,Central,Resolved,59
+REQ0183,2026-04-22,2026-04-23,Service support,North,Resolved,26
+REQ0184,2026-04-17,,Service support,Central,Open,22
+REQ0185,2026-04-17,2026-04-21,Cloud workspace,North,Resolved,29
+REQ0186,2026-04-03,2026-04-09,Cloud workspace,Central,Resolved,60
+REQ0187,2026-04-21,,Analytics,Central,Open,58
+REQ0188,2026-04-11,,Service support,South,Open,79
+REQ0189,2026-04-02,2026-04-05,Service support,North,Resolved,39
+REQ0190,2026-04-24,,Analytics,Central,Open,66
+REQ0191,2026-04-06,,Service support,Central,Open,51
+REQ0192,2026-04-02,2026-04-04,Cloud workspace,Central,Resolved,41
+REQ0193,2026-04-17,2026-04-19,Cloud workspace,South,Resolved,31
+REQ0194,2026-04-06,,Analytics,South,Open,40
+REQ0195,2026-04-16,2026-04-19,Service support,North,Resolved,68
+REQ0196,2026-04-09,,Service support,North,Open,46
+REQ0197,2026-04-22,2026-04-25,Service support,North,Resolved,85
+REQ0198,2026-04-10,2026-04-14,Service support,Central,Resolved,48
+REQ0199,2026-04-07,2026-04-11,Cloud workspace,Central,Resolved,83
+REQ0200,2026-04-12,,Service support,Central,Open,12
+REQ0201,2026-04-22,2026-04-29,Cloud workspace,Central,Resolved,16
+REQ0202,2026-04-20,2026-04-23,Service support,Central,Resolved,39
+REQ0203,2026-04-20,2026-04-25,Cloud workspace,North,Resolved,42
+REQ0204,2026-04-22,2026-04-24,Service support,South,Resolved,90
+REQ0205,2026-04-04,2026-04-08,Service support,South,Resolved,14
+REQ0206,2026-04-19,2026-04-22,Cloud workspace,South,Resolved,51
+REQ0207,2026-04-24,2026-05-01,Cloud workspace,North,Resolved,79
+REQ0208,2026-04-12,,Service support,South,Open,42
+REQ0209,2026-04-16,,Cloud workspace,South,Open,24
+REQ0210,2026-04-15,2026-04-17,Analytics,North,Resolved,60
+REQ0211,2026-04-18,2026-04-19,Cloud workspace,North,Resolved,43
+REQ0212,2026-04-18,2026-04-21,Analytics,Central,Resolved,84
+REQ0213,2026-04-13,2026-04-15,Service support,Central,Resolved,70
+REQ0214,2026-04-01,2026-04-06,Service support,South,Resolved,38
+REQ0215,2026-04-21,2026-04-24,Analytics,South,Resolved,62
+REQ0216,2026-04-04,,Analytics,North,Open,73
+REQ0217,2026-04-04,,Analytics,North,Open,59
+REQ0218,2026-04-15,,Cloud workspace,South,Open,79
+REQ0219,2026-04-14,2026-04-18,Service support,South,Resolved,22
+REQ0220,2026-04-16,,Service support,Central,Open,14
+REQ0221,2026-04-23,2026-04-25,Cloud workspace,North,Resolved,56
+REQ0222,2026-04-04,2026-04-07,Service support,Central,Resolved,17
+REQ0223,2026-04-13,,Cloud workspace,North,Open,68
+REQ0224,2026-04-03,2026-04-08,Service support,North,Resolved,12
+REQ0225,2026-04-02,,Cloud workspace,North,Open,82
+REQ0226,2026-04-07,2026-04-09,Analytics,South,Resolved,39
+REQ0227,2026-04-11,2026-04-13,Analytics,South,Resolved,26
+REQ0228,2026-04-18,2026-04-25,Cloud workspace,North,Resolved,13
+REQ0229,2026-04-05,2026-04-07,Analytics,Central,Resolved,85
+REQ0230,2026-04-11,2026-04-13,Analytics,North,Resolved,63
+REQ0231,2026-04-17,2026-04-21,Analytics,South,Resolved,56
+REQ0232,2026-04-17,2026-04-19,Service support,North,Resolved,88
+REQ0233,2026-04-02,2026-04-06,Service support,South,Resolved,13
+REQ0234,2026-04-02,2026-04-03,Cloud workspace,Central,Resolved,72
+REQ0235,2026-04-23,,Cloud workspace,North,Open,87
+REQ0236,2026-04-05,2026-04-10,Analytics,North,Resolved,80
+REQ0237,2026-04-23,,Cloud workspace,Central,Open,47
+REQ0238,2026-04-15,2026-04-16,Service support,South,Resolved,80
+REQ0239,2026-04-24,2026-04-26,Analytics,Central,Resolved,62
+REQ0240,2026-04-11,2026-04-12,Cloud workspace,Central,Resolved,50
+REQ0241,2026-05-14,2026-05-16,Cloud workspace,South,Resolved,70
+REQ0242,2026-05-03,2026-05-04,Analytics,North,Resolved,57
+REQ0243,2026-05-05,2026-05-10,Service support,North,Resolved,81
+REQ0244,2026-05-11,2026-05-15,Service support,North,Resolved,16
+REQ0245,2026-05-10,2026-05-15,Service support,Central,Resolved,74
+REQ0246,2026-05-07,2026-05-08,Analytics,South,Resolved,54
+REQ0247,2026-05-18,2026-05-23,Cloud workspace,North,Resolved,38
+REQ0248,2026-05-14,2026-05-19,Service support,South,Resolved,13
+REQ0249,2026-05-20,2026-05-22,Service support,South,Resolved,44
+REQ0250,2026-05-23,2026-05-25,Cloud workspace,Central,Resolved,28
+REQ0251,2026-05-19,2026-05-20,Service support,Central,Resolved,21
+REQ0252,2026-05-24,2026-05-28,Service support,North,Resolved,53
+REQ0253,2026-05-06,2026-05-13,Cloud workspace,Central,Resolved,82
+REQ0254,2026-05-20,2026-05-25,Analytics,North,Resolved,16
+REQ0255,2026-05-22,2026-05-26,Analytics,Central,Resolved,72
+REQ0256,2026-05-20,2026-05-27,Cloud workspace,Central,Resolved,75
+REQ0257,2026-05-04,2026-05-10,Cloud workspace,Central,Resolved,85
+REQ0258,2026-05-16,2026-05-18,Service support,South,Resolved,60
+REQ0259,2026-05-20,2026-05-22,Analytics,North,Resolved,27
+REQ0260,2026-05-09,2026-05-13,Cloud workspace,Central,Resolved,65
+REQ0261,2026-05-06,2026-05-08,Analytics,Central,Resolved,74
+REQ0262,2026-05-18,2026-05-19,Service support,Central,Resolved,65
+REQ0263,2026-05-01,,Cloud workspace,North,Open,64
+REQ0264,2026-05-19,2026-05-22,Cloud workspace,South,Resolved,24
+REQ0265,2026-05-13,2026-05-18,Analytics,Central,Resolved,68
+REQ0266,2026-05-23,2026-05-24,Cloud workspace,North,Resolved,41
+REQ0267,2026-05-14,2026-05-18,Service support,Central,Resolved,49
+REQ0268,2026-05-24,2026-05-26,Cloud workspace,North,Resolved,19
+REQ0269,2026-05-17,2026-05-19,Service support,North,Resolved,54
+REQ0270,2026-05-12,2026-05-14,Service support,South,Resolved,23
+REQ0271,2026-05-05,2026-05-07,Cloud workspace,North,Resolved,19
+REQ0272,2026-05-06,2026-05-11,Service support,Central,Resolved,84
+REQ0273,2026-05-15,2026-05-20,Service support,South,Resolved,51
+REQ0274,2026-05-21,2026-05-25,Cloud workspace,North,Resolved,66
+REQ0275,2026-05-21,2026-05-24,Cloud workspace,Central,Resolved,74
+REQ0276,2026-05-03,2026-05-04,Cloud workspace,Central,Resolved,57
+REQ0277,2026-05-10,,Analytics,South,Open,88
+REQ0278,2026-05-20,2026-05-25,Service support,Central,Resolved,15
+REQ0279,2026-05-15,2026-05-20,Service support,South,Resolved,70
+REQ0280,2026-05-17,2026-05-20,Analytics,North,Resolved,20
+REQ0281,2026-05-17,2026-05-21,Service support,North,Resolved,66
+REQ0282,2026-05-17,2026-05-20,Service support,South,Resolved,46
+REQ0283,2026-05-13,2026-05-14,Cloud workspace,Central,Resolved,90
+REQ0284,2026-05-21,2026-05-26,Cloud workspace,North,Resolved,59
+REQ0285,2026-05-10,,Cloud workspace,South,Open,29
+REQ0286,2026-05-11,2026-05-14,Analytics,South,Resolved,49
+REQ0287,2026-05-21,2026-05-26,Service support,South,Resolved,20
+REQ0288,2026-05-10,2026-05-13,Service support,Central,Resolved,26
+REQ0289,2026-05-22,,Service support,South,Open,21
+REQ0290,2026-05-21,2026-05-22,Service support,Central,Resolved,56
+REQ0291,2026-05-10,2026-05-14,Analytics,North,Resolved,34
+REQ0292,2026-05-08,2026-05-09,Analytics,North,Resolved,74
+REQ0293,2026-05-18,2026-05-21,Service support,South,Resolved,89
+REQ0294,2026-05-05,2026-05-07,Service support,Central,Resolved,89
+REQ0295,2026-05-06,2026-05-09,Service support,Central,Resolved,40
+REQ0296,2026-05-15,2026-05-19,Service support,Central,Resolved,39
+REQ0297,2026-05-18,,Analytics,Central,Open,34
+REQ0298,2026-05-12,,Service support,South,Open,46
+REQ0299,2026-05-13,2026-05-15,Service support,South,Resolved,35
+REQ0300,2026-05-20,2026-05-24,Analytics,Central,Resolved,57
+REQ0301,2026-06-18,,Analytics,South,Open,46
+REQ0302,2026-06-03,2026-06-08,Analytics,Central,Resolved,28
+REQ0303,2026-06-14,2026-06-17,Analytics,North,Resolved,13
+REQ0304,2026-06-14,2026-06-16,Analytics,Central,Resolved,59
+REQ0305,2026-06-03,2026-06-04,Cloud workspace,North,Resolved,52
+REQ0306,2026-06-05,2026-06-09,Analytics,North,Resolved,27
+REQ0307,2026-06-23,2026-06-24,Cloud workspace,Central,Resolved,12
+REQ0308,2026-06-09,2026-06-14,Analytics,North,Resolved,77
+REQ0309,2026-06-14,2026-06-15,Analytics,Central,Resolved,16
+REQ0310,2026-06-08,2026-06-12,Cloud workspace,South,Resolved,18
+REQ0311,2026-06-04,2026-06-10,Cloud workspace,South,Resolved,75
+REQ0312,2026-06-19,2026-06-23,Analytics,South,Resolved,10
+REQ0313,2026-06-20,2026-06-22,Cloud workspace,North,Resolved,20
+REQ0314,2026-06-17,,Cloud workspace,North,Open,74
+REQ0315,2026-06-17,2026-06-21,Service support,North,Resolved,15
+REQ0316,2026-06-21,2026-06-22,Cloud workspace,Central,Resolved,55
+REQ0317,2026-06-03,2026-06-09,Cloud workspace,North,Resolved,23
+REQ0318,2026-06-19,2026-06-22,Service support,Central,Resolved,79
+REQ0319,2026-06-11,2026-06-15,Service support,North,Resolved,71
+REQ0320,2026-06-21,2026-06-25,Analytics,North,Resolved,14
+REQ0321,2026-06-10,2026-06-11,Analytics,North,Resolved,50
+REQ0322,2026-06-10,,Service support,Central,Open,70
+REQ0323,2026-06-09,2026-06-12,Analytics,South,Resolved,16
+REQ0324,2026-06-21,2026-06-24,Cloud workspace,Central,Resolved,65
+REQ0325,2026-06-13,,Service support,Central,Open,53
+REQ0326,2026-06-06,2026-06-13,Cloud workspace,South,Resolved,76
+REQ0327,2026-06-09,2026-06-13,Analytics,South,Resolved,87
+REQ0328,2026-06-06,2026-06-07,Service support,Central,Resolved,51
+REQ0329,2026-06-22,2026-06-28,Cloud workspace,Central,Resolved,64
+REQ0330,2026-06-06,2026-06-07,Service support,Central,Resolved,55
+REQ0331,2026-06-20,2026-06-27,Cloud workspace,Central,Resolved,17
+REQ0332,2026-06-03,2026-06-08,Service support,South,Resolved,30
+REQ0333,2026-06-01,2026-06-05,Analytics,South,Resolved,14
+REQ0334,2026-06-05,2026-06-08,Analytics,North,Resolved,56
+REQ0335,2026-06-13,2026-06-17,Service support,North,Resolved,57
+REQ0336,2026-06-12,2026-06-17,Cloud workspace,North,Resolved,56
+REQ0337,2026-06-13,2026-06-14,Cloud workspace,South,Resolved,13
+REQ0338,2026-06-24,2026-06-29,Analytics,Central,Resolved,25
+REQ0339,2026-06-09,2026-06-14,Cloud workspace,South,Resolved,46
+REQ0340,2026-06-23,2026-06-30,Cloud workspace,North,Resolved,19
+REQ0341,2026-06-15,2026-06-16,Analytics,South,Resolved,50
+REQ0342,2026-06-22,2026-06-27,Cloud workspace,South,Resolved,47
+REQ0343,2026-06-10,2026-06-12,Analytics,South,Resolved,56
+REQ0344,2026-06-17,,Analytics,North,Open,40
+REQ0345,2026-06-16,2026-06-19,Analytics,Central,Resolved,69
+REQ0346,2026-06-18,,Analytics,South,Open,49
+REQ0347,2026-06-13,2026-06-17,Service support,South,Resolved,62
+REQ0348,2026-06-19,,Analytics,North,Open,67
+REQ0349,2026-06-15,2026-06-20,Service support,South,Resolved,85
+REQ0350,2026-06-06,2026-06-07,Analytics,Central,Resolved,25
+REQ0351,2026-06-17,2026-06-20,Analytics,Central,Resolved,38
+REQ0352,2026-06-12,,Service support,Central,Open,35
+REQ0353,2026-06-21,2026-06-24,Service support,Central,Resolved,88
+REQ0354,2026-06-18,2026-06-23,Analytics,South,Resolved,84
+REQ0355,2026-06-05,2026-06-10,Analytics,South,Resolved,53
+REQ0356,2026-06-19,2026-06-24,Analytics,North,Resolved,43
+REQ0357,2026-06-21,2026-06-22,Analytics,South,Resolved,73
+REQ0358,2026-06-21,2026-06-24,Service support,Central,Resolved,71
+REQ0359,2026-06-08,2026-06-09,Service support,Central,Resolved,17
+REQ0360,2026-06-06,2026-06-08,Cloud workspace,Central,Resolved,53
+REQ0001,2026-01-21,2026-01-23,Analytics,North,Resolved,38
+BAD01,2026-01-05,2026-01-10,Service support,North,Resolved,-1
+BAD02,invalid,2026-01-21,Cloud workspace,North,Resolved,39
+BAD03,2026-01-17,2026-01-22,Service support,North,Unknown,63
+BAD04,2026-01-08,,Cloud workspace,South,Resolved,10

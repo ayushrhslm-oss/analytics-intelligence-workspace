@@ -1,0 +1,646 @@
+{
+  "seed": 42,
+  "sla_days": 3,
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "services": [
+    "Analytics",
+    "Cloud workspace",
+    "Service support"
+  ],
+  "regions": [
+    "North",
+    "Central",
+    "South"
+  ],
+  "quality": {
+    "raw": 365,
+    "accepted": 360,
+    "rejected": 5,
+    "reconciliation": true
+  },
+  "rejects": [
+    {
+      "record": "REQ0001",
+      "reason": "missing or duplicate request id"
+    },
+    {
+      "record": "BAD01",
+      "reason": "negative cost"
+    },
+    {
+      "record": "BAD02",
+      "reason": "invalid date or amount"
+    },
+    {
+      "record": "BAD03",
+      "reason": "invalid status"
+    },
+    {
+      "record": "BAD04",
+      "reason": "status and closure mismatch"
+    }
+  ],
+  "groups": [
+    {
+      "month": "2026-01",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 1,
+      "resolved": 1,
+      "open": 0,
+      "resolution_days": 2.0,
+      "breached": 0,
+      "cost_units": 22
+    },
+    {
+      "month": "2026-01",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 5,
+      "open": 2,
+      "resolution_days": 21.0,
+      "breached": 3,
+      "cost_units": 445
+    },
+    {
+      "month": "2026-01",
+      "region": "Central",
+      "service": "Service support",
+      "total": 13,
+      "resolved": 9,
+      "open": 4,
+      "resolution_days": 31.0,
+      "breached": 5,
+      "cost_units": 466
+    },
+    {
+      "month": "2026-01",
+      "region": "North",
+      "service": "Analytics",
+      "total": 9,
+      "resolved": 9,
+      "open": 0,
+      "resolution_days": 27.0,
+      "breached": 4,
+      "cost_units": 400
+    },
+    {
+      "month": "2026-01",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 8,
+      "resolved": 7,
+      "open": 1,
+      "resolution_days": 29.0,
+      "breached": 5,
+      "cost_units": 450
+    },
+    {
+      "month": "2026-01",
+      "region": "North",
+      "service": "Service support",
+      "total": 9,
+      "resolved": 7,
+      "open": 2,
+      "resolution_days": 27.0,
+      "breached": 5,
+      "cost_units": 560
+    },
+    {
+      "month": "2026-01",
+      "region": "South",
+      "service": "Analytics",
+      "total": 10,
+      "resolved": 9,
+      "open": 1,
+      "resolution_days": 27.0,
+      "breached": 4,
+      "cost_units": 419
+    },
+    {
+      "month": "2026-01",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 1,
+      "resolved": 1,
+      "open": 0,
+      "resolution_days": 7.0,
+      "breached": 1,
+      "cost_units": 10
+    },
+    {
+      "month": "2026-01",
+      "region": "South",
+      "service": "Service support",
+      "total": 2,
+      "resolved": 2,
+      "open": 0,
+      "resolution_days": 8.0,
+      "breached": 1,
+      "cost_units": 78
+    },
+    {
+      "month": "2026-02",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 8,
+      "resolved": 8,
+      "open": 0,
+      "resolution_days": 32.0,
+      "breached": 5,
+      "cost_units": 341
+    },
+    {
+      "month": "2026-02",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 5,
+      "open": 2,
+      "resolution_days": 19.0,
+      "breached": 3,
+      "cost_units": 356
+    },
+    {
+      "month": "2026-02",
+      "region": "Central",
+      "service": "Service support",
+      "total": 12,
+      "resolved": 9,
+      "open": 3,
+      "resolution_days": 22.0,
+      "breached": 2,
+      "cost_units": 576
+    },
+    {
+      "month": "2026-02",
+      "region": "North",
+      "service": "Analytics",
+      "total": 7,
+      "resolved": 7,
+      "open": 0,
+      "resolution_days": 20.0,
+      "breached": 2,
+      "cost_units": 331
+    },
+    {
+      "month": "2026-02",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 6,
+      "open": 1,
+      "resolution_days": 30.0,
+      "breached": 5,
+      "cost_units": 317
+    },
+    {
+      "month": "2026-02",
+      "region": "North",
+      "service": "Service support",
+      "total": 6,
+      "resolved": 4,
+      "open": 2,
+      "resolution_days": 12.0,
+      "breached": 2,
+      "cost_units": 284
+    },
+    {
+      "month": "2026-02",
+      "region": "South",
+      "service": "Analytics",
+      "total": 8,
+      "resolved": 5,
+      "open": 3,
+      "resolution_days": 18.0,
+      "breached": 3,
+      "cost_units": 582
+    },
+    {
+      "month": "2026-02",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 3,
+      "resolved": 3,
+      "open": 0,
+      "resolution_days": 13.0,
+      "breached": 3,
+      "cost_units": 137
+    },
+    {
+      "month": "2026-02",
+      "region": "South",
+      "service": "Service support",
+      "total": 2,
+      "resolved": 2,
+      "open": 0,
+      "resolution_days": 4.0,
+      "breached": 0,
+      "cost_units": 105
+    },
+    {
+      "month": "2026-03",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 6,
+      "resolved": 6,
+      "open": 0,
+      "resolution_days": 24.0,
+      "breached": 4,
+      "cost_units": 230
+    },
+    {
+      "month": "2026-03",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 5,
+      "open": 2,
+      "resolution_days": 31.0,
+      "breached": 5,
+      "cost_units": 384
+    },
+    {
+      "month": "2026-03",
+      "region": "Central",
+      "service": "Service support",
+      "total": 13,
+      "resolved": 11,
+      "open": 2,
+      "resolution_days": 43.0,
+      "breached": 8,
+      "cost_units": 722
+    },
+    {
+      "month": "2026-03",
+      "region": "North",
+      "service": "Analytics",
+      "total": 5,
+      "resolved": 5,
+      "open": 0,
+      "resolution_days": 18.0,
+      "breached": 3,
+      "cost_units": 308
+    },
+    {
+      "month": "2026-03",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 4,
+      "resolved": 4,
+      "open": 0,
+      "resolution_days": 11.0,
+      "breached": 0,
+      "cost_units": 221
+    },
+    {
+      "month": "2026-03",
+      "region": "North",
+      "service": "Service support",
+      "total": 5,
+      "resolved": 3,
+      "open": 2,
+      "resolution_days": 7.0,
+      "breached": 1,
+      "cost_units": 275
+    },
+    {
+      "month": "2026-03",
+      "region": "South",
+      "service": "Analytics",
+      "total": 7,
+      "resolved": 6,
+      "open": 1,
+      "resolution_days": 17.0,
+      "breached": 3,
+      "cost_units": 351
+    },
+    {
+      "month": "2026-03",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 7,
+      "open": 0,
+      "resolution_days": 21.0,
+      "breached": 2,
+      "cost_units": 429
+    },
+    {
+      "month": "2026-03",
+      "region": "South",
+      "service": "Service support",
+      "total": 6,
+      "resolved": 5,
+      "open": 1,
+      "resolution_days": 12.0,
+      "breached": 1,
+      "cost_units": 246
+    },
+    {
+      "month": "2026-04",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 5,
+      "resolved": 3,
+      "open": 2,
+      "resolution_days": 7.0,
+      "breached": 0,
+      "cost_units": 355
+    },
+    {
+      "month": "2026-04",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 6,
+      "open": 1,
+      "resolution_days": 21.0,
+      "breached": 3,
+      "cost_units": 369
+    },
+    {
+      "month": "2026-04",
+      "region": "Central",
+      "service": "Service support",
+      "total": 9,
+      "resolved": 5,
+      "open": 4,
+      "resolution_days": 16.0,
+      "breached": 2,
+      "cost_units": 332
+    },
+    {
+      "month": "2026-04",
+      "region": "North",
+      "service": "Analytics",
+      "total": 5,
+      "resolved": 3,
+      "open": 2,
+      "resolution_days": 9.0,
+      "breached": 1,
+      "cost_units": 335
+    },
+    {
+      "month": "2026-04",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 10,
+      "resolved": 6,
+      "open": 4,
+      "resolution_days": 26.0,
+      "breached": 4,
+      "cost_units": 514
+    },
+    {
+      "month": "2026-04",
+      "region": "North",
+      "service": "Service support",
+      "total": 7,
+      "resolved": 6,
+      "open": 1,
+      "resolution_days": 17.0,
+      "breached": 1,
+      "cost_units": 364
+    },
+    {
+      "month": "2026-04",
+      "region": "South",
+      "service": "Analytics",
+      "total": 5,
+      "resolved": 4,
+      "open": 1,
+      "resolution_days": 11.0,
+      "breached": 1,
+      "cost_units": 223
+    },
+    {
+      "month": "2026-04",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 4,
+      "resolved": 2,
+      "open": 2,
+      "resolution_days": 5.0,
+      "breached": 0,
+      "cost_units": 185
+    },
+    {
+      "month": "2026-04",
+      "region": "South",
+      "service": "Service support",
+      "total": 8,
+      "resolved": 6,
+      "open": 2,
+      "resolution_days": 20.0,
+      "breached": 4,
+      "cost_units": 378
+    },
+    {
+      "month": "2026-05",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 5,
+      "resolved": 4,
+      "open": 1,
+      "resolution_days": 15.0,
+      "breached": 3,
+      "cost_units": 305
+    },
+    {
+      "month": "2026-05",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 8,
+      "resolved": 8,
+      "open": 0,
+      "resolution_days": 31.0,
+      "breached": 4,
+      "cost_units": 556
+    },
+    {
+      "month": "2026-05",
+      "region": "Central",
+      "service": "Service support",
+      "total": 11,
+      "resolved": 11,
+      "open": 0,
+      "resolution_days": 34.0,
+      "breached": 5,
+      "cost_units": 558
+    },
+    {
+      "month": "2026-05",
+      "region": "North",
+      "service": "Analytics",
+      "total": 6,
+      "resolved": 6,
+      "open": 0,
+      "resolution_days": 16.0,
+      "breached": 2,
+      "cost_units": 228
+    },
+    {
+      "month": "2026-05",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 7,
+      "resolved": 6,
+      "open": 1,
+      "resolution_days": 19.0,
+      "breached": 3,
+      "cost_units": 306
+    },
+    {
+      "month": "2026-05",
+      "region": "North",
+      "service": "Service support",
+      "total": 5,
+      "resolved": 5,
+      "open": 0,
+      "resolution_days": 19.0,
+      "breached": 4,
+      "cost_units": 270
+    },
+    {
+      "month": "2026-05",
+      "region": "South",
+      "service": "Analytics",
+      "total": 3,
+      "resolved": 2,
+      "open": 1,
+      "resolution_days": 4.0,
+      "breached": 0,
+      "cost_units": 191
+    },
+    {
+      "month": "2026-05",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 3,
+      "resolved": 2,
+      "open": 1,
+      "resolution_days": 5.0,
+      "breached": 0,
+      "cost_units": 123
+    },
+    {
+      "month": "2026-05",
+      "region": "South",
+      "service": "Service support",
+      "total": 12,
+      "resolved": 10,
+      "open": 2,
+      "resolution_days": 34.0,
+      "breached": 4,
+      "cost_units": 518
+    },
+    {
+      "month": "2026-06",
+      "region": "Central",
+      "service": "Analytics",
+      "total": 7,
+      "resolved": 7,
+      "open": 0,
+      "resolution_days": 20.0,
+      "breached": 2,
+      "cost_units": 260
+    },
+    {
+      "month": "2026-06",
+      "region": "Central",
+      "service": "Cloud workspace",
+      "total": 6,
+      "resolved": 6,
+      "open": 0,
+      "resolution_days": 20.0,
+      "breached": 2,
+      "cost_units": 266
+    },
+    {
+      "month": "2026-06",
+      "region": "Central",
+      "service": "Service support",
+      "total": 9,
+      "resolved": 6,
+      "open": 3,
+      "resolution_days": 12.0,
+      "breached": 0,
+      "cost_units": 519
+    },
+    {
+      "month": "2026-06",
+      "region": "North",
+      "service": "Analytics",
+      "total": 9,
+      "resolved": 7,
+      "open": 2,
+      "resolution_days": 25.0,
+      "breached": 4,
+      "cost_units": 387
+    },
+    {
+      "month": "2026-06",
+      "region": "North",
+      "service": "Cloud workspace",
+      "total": 6,
+      "resolved": 5,
+      "open": 1,
+      "resolution_days": 21.0,
+      "breached": 3,
+      "cost_units": 244
+    },
+    {
+      "month": "2026-06",
+      "region": "North",
+      "service": "Service support",
+      "total": 3,
+      "resolved": 3,
+      "open": 0,
+      "resolution_days": 12.0,
+      "breached": 3,
+      "cost_units": 143
+    },
+    {
+      "month": "2026-06",
+      "region": "South",
+      "service": "Analytics",
+      "total": 11,
+      "resolved": 9,
+      "open": 2,
+      "resolution_days": 29.0,
+      "breached": 5,
+      "cost_units": 538
+    },
+    {
+      "month": "2026-06",
+      "region": "South",
+      "service": "Cloud workspace",
+      "total": 6,
+      "resolved": 6,
+      "open": 0,
+      "resolution_days": 28.0,
+      "breached": 5,
+      "cost_units": 275
+    },
+    {
+      "month": "2026-06",
+      "region": "South",
+      "service": "Service support",
+      "total": 3,
+      "resolved": 3,
+      "open": 0,
+      "resolution_days": 14.0,
+      "breached": 3,
+      "cost_units": 177
+    }
+  ]
+}
